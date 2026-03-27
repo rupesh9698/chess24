@@ -1,0 +1,84 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0e0d0b;
+  --bg2: #161410;
+  --bg3: #1e1b16;
+  --bg4: #26221c;
+  --border: #3a3328;
+  --border2: #4d4638;
+  --text: #e8e0d0;
+  --text2: #a89880;
+  --text3: #6b5e4e;
+
+  --red:    #c84040;
+  --blue:   #3a78c8;
+  --yellow: #c8a020;
+  --green:  #3a9850;
+  --red-bg:    #2a1010;
+  --blue-bg:   #101828;
+  --yellow-bg: #1e1800;
+  --green-bg:  #0a1e10;
+
+  --dead-sq:  #0e0d0b;
+  --font-display: 'Crimson Pro', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* Mobile viewport height fix (handles iOS Safari 100vh issue) */
+/* dvh = dynamic viewport height — accounts for iOS Safari address bar */
+html {
+  height: 100%;
+  height: 100dvh;
+}
+
+body {
+  height: 100%;
+  height: 100dvh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.5;
+  /* Prevent bounce scroll on iOS */
+  overscroll-behavior: none;
+}
+
+#root {
+  height: 100%;
+  height: 100dvh;
+}
+
+button {
+  font-family: var(--font-display);
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+  /* Prevent tap highlight on mobile */
+  -webkit-tap-highlight-color: transparent;
+}
+
+input {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  /* Prevent iOS zoom on input focus */
+  font-size: max(16px, 1rem);
+}
+
+/* Prevent text selection on board clicks */
+.no-select {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--bg2); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
+
+/* Input placeholder */
+input::placeholder { color: var(--text3); }
+
+/* Smooth font rendering */
+body { -webkit-font-smoothing: antialiased; }
