@@ -18,7 +18,7 @@ Open a terminal and run these commands:
 ### 1. Install server dependencies
 
 ```
-cd quadchess/server
+cd Chess24/Server
 npm install
 ```
 
@@ -40,7 +40,7 @@ You need **two terminal windows open at the same time**.
 ### Terminal 1 — Start the server
 
 ```
-cd quadchess/server
+cd Chess24/Server
 npm start
 ```
 
@@ -49,7 +49,7 @@ You should see: `🟢 Server running on http://localhost:3001`
 ### Terminal 2 — Start the website
 
 ```
-cd quadchess/client
+cd Chess24/Client
 npm start
 ```
 
@@ -100,7 +100,7 @@ A player is **eliminated** when their King is captured. Last player standing win
 ## Project structure
 
 ```
-quadchess/
+Chess24/
   server/
     index.js        ← Game server (Node.js + Socket.io)
     package.json
